@@ -90,9 +90,9 @@ My goal is to develop strong problem-solving skills and become an industry-ready
 
 ### Topics to Learn
 
-- [ ] Introduction to NumPy
-- [ ] NumPy Installation and Import
-- [ ] Creating NumPy Arrays
+- [x] Introduction to NumPy
+- [x] NumPy Installation and Import
+- [x] Creating NumPy Arrays
 - [ ] Array Attributes
 - [ ] Dimensions and Shapes
 - [ ] Indexing and Slicing
